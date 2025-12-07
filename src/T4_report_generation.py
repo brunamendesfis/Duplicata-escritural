@@ -59,7 +59,7 @@ def generate_report(df_predictions, output_filename='automated_credit_reports.cs
     df_report = df_predictions[report_columns]
     
     # Save the final report
-    output_path = 'data/processed' # Using 'processed' for intermediate reports
+    output_path = 'data/processed' 
     file_path = os.path.join(output_path, output_filename)
     df_report.to_csv(file_path, index=False, encoding='utf-8')
     
